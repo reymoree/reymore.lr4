@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа 4 — Погода (Fetch API)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Погода</h1>
+      <p class="subtitle">Лабораторная работа 4 · Асинхронный JS · Fetch API</p>
+    </header>
+
+    <section class="search">
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="cityInput" 
+          placeholder="Введите город..." 
+          value="Москва"
+          autocomplete="off"
+        >
+        <button id="searchBtn" class="btn">Узнать погоду</button>
+      </div>
+      <div class="quick-cities">
+        <button class="chip" data-city="Москва">Москва</button>
+        <button class="chip" data-city="Санкт-Петербург">Санкт-Петербург</button>
+        <button class="chip" data-city="Новосибирск">Новосибирск</button>
+        <button class="chip" data-city="Екатеринбург">Екатеринбург</button>
+        <button class="chip" data-city="Казань">Казань</button>
+      </div>
+    </section>
+
+    <div id="status" class="status"></div>
+
+    <div id="weather" class="weather-content"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
